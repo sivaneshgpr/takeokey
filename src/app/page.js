@@ -13,7 +13,6 @@ import {
   ArrowUpRight,
   X,
   MessageCircle,
-  
 } from "lucide-react";
 
 import Reveal from "./Reveal";
@@ -51,12 +50,12 @@ const services = [
 
 const reviews = [
   {
-    initial: "S",
-    name: "Shanmuga Raja",
-    details: "4 reviews · 3 photos",
-    date: "2 months ago",
+    initial: "U",
+    name: "Uva",
+    details: "Local Guide · 17 reviews · 7 photos",
+    date: "2 years ago",
     message:
-      "We had such a wonderful experience with the photography team for my puberty function. The photographers were extremely friendly and made me feel so comfortable throughout the entire shoot. They were very patient, sweet, and made sure I felt confident and natural in every picture. The outdoor shoot was also amazing, and the photos came out so beautiful and memorable. We're really happy with their work and the way they captured every special moment so perfectly. Definitely a wonderful experience! 💗✨",
+      "Photographer Jaya Murugan really helped us walk through starting from the package details to album delivery. Was calm and composed in his work. Thanks for the awesome work 🤙",
   },
   {
     initial: "V",
@@ -67,12 +66,12 @@ const reviews = [
       "Fantastic photographers, they do creative shoots well, personally I experienced the best studio in our home Town Aruppukkottai was TakeOkay studios. 👌 👍",
   },
   {
-    initial: "S",
-    name: "Surya",
-    details: "3 reviews · 16 photos",
-    date: "a year ago",
+    initial: "R",
+    name: "Raja Raja",
+    details: "1 review",
+    date: "2 years ago",
     message:
-      "I had the pleasure of working with Take Okay Studios for my wife's baby shower, and I couldn't be more impressed with their work. From the moment I received the photos, I was absolutely blown away. The quality and creativity of each shot exceeded my expectations, capturing every beautiful moment in such a unique and heartfelt way. The photos are more than just pictures—they're memories we will cherish forever. The team at Take Okay Studios was professional, friendly, and truly talented. If you're looking for a photographer who can bring your special moments to life, I highly recommend Take Okay Studios in Aruppukottai. Thank you for making our day unforgettable!",
+      "I'm so satisfied with my engagement album, nenga than en wedding ku photography pannanum",
   },
 ];
 
@@ -175,6 +174,7 @@ export default function Home() {
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: "15px" }}>
+          {/* Instagram Icon - Top */}
           <a
             href="https://www.instagram.com/takeokay.studios/"
             target="_blank"
